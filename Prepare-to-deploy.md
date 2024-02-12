@@ -55,3 +55,13 @@ $ nano ~/.ssh/authorized_keys
 ```
 
 Create the `.ssh` directory if it doesn't exist, then open the `authorized_keys` file in a text editor. Paste the contents of `github.pub` into this file.
+
+#### 7. Install NVM, Node.js, PM2:
+```bash
+$ curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
+$ source ~/.bashrc
+$ nvm install 20.11.0
+$ npm install pm2 -g
+```
+
+This step involves installing NVM (Node Version Manager) to manage Node.js versions, installing a specific version of Node.js (20.11.0) using NVM, and installing PM2 globally using npm so you can manage your Node.js applications.
